@@ -1,0 +1,30 @@
+
+.selectable {
+    cursor: pointer;
+}
+
+#seccion1{
+    text-align: center;
+}
+
+#headerr{
+    background-color: rgb(175, 120, 226);
+    border: 2px solid rgb(151, 76, 161);
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+#headerr2{
+    text-align: center;
+    background-color: blueviolet;
+    border: 3px solid black;
+    margin: 15px;
+    border-radius: 9px;
+}
+
+#headerr3{
+    background-color: rgb(175, 120, 226);
+    border: 2px solid rgb(151, 76, 161);
+}
